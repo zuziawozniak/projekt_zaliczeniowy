@@ -19,3 +19,13 @@ Wszystkie najważniejsze informacje o fryzjerce, jej usługach i zapisach na wiz
 ### 4. Rozwiązanie
 Strona internetowa, która zawiera wszelkie najważniejsze dotychczas rozproszone informacje.
 ### 5. Kanały 
+Do odbiorców można dotrzeć za pomocą mediów społecznościowych fryzjerki, link udostępniany w salonie, przez polecenia obecnych klientek.
+### 6. Strumienie zasobów
+Zasobami projektu są zdjęcia fryzur i informacje przekazane przez fryzjerkę, jej opinie na temat strony.
+### 7. Koszty
+Brak kosztów. 
+### 8. Wskaźniki 
+- większa ilość klientek, osób zainteresowanych salonem, pracą fryzjerki.
+- mniej powtarzających się pytań otrzymywanych przez fryzjerkę o podstawowe informacje
+### 9. Przewaga
+Strona jest dopasowana do konkretnej fryzjerki. Pokazuje jej wykształcenie, doświadczenie, styl pracy i zdjęcia fryzur przez nia zrobionych. Dzięki temu może budować większe zaufanie wśród zainteresowanej społeczności. Strona interentowa może pokazać odbiorcom, że fryzjerka dba o wygodę swoich klientek.
