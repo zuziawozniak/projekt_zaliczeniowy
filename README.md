@@ -29,3 +29,15 @@ Brak kosztów.
 - mniej powtarzających się pytań otrzymywanych przez fryzjerkę o podstawowe informacje
 ### 9. Przewaga
 Strona jest dopasowana do konkretnej fryzjerki. Pokazuje jej wykształcenie, doświadczenie, styl pracy i zdjęcia fryzur przez nia zrobionych. Dzięki temu może budować większe zaufanie wśród zainteresowanej społeczności. Strona interentowa może pokazać odbiorcom, że fryzjerka dba o wygodę swoich klientek.
+
+## Myślenie projektowe
+### 1. Empatia 
+Zrozumienie potrzeb klientek. Ułatwienie im kontaktu z salonem oraz umożliwienie zobaczenia prac, usług przed umówieniem wizyty.
+### 2. Definicja
+Jak należy sprawić, aby osoba zainteresowana wizytą szybko znalazła ofertę, zdjęcia fryzur, adres, kontakt i sposób zapisu w jednym miejscu?
+### 3. Ideacja
+Zapytanie fryzjerki o najczęstsze pytania klientek np. czy mają problem z kontaktem z salonem.
+- Sekcja powitalna
+- Sekcja "O mnie"
+- Lista usług
+-
