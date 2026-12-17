@@ -40,4 +40,10 @@ Zapytanie fryzjerki o najczęstsze pytania klientek np. czy mają problem z kont
 - Sekcja powitalna
 - Sekcja "O mnie"
 - Lista usług
--
+- Zdjęcia fryzur
+- Sekcja zapisu na wizytę
+- Stopka- adres, kontakt 
+### 4. Prototyp
+Strona stworzona w Visual Studio Code w HTML i CSS, zapisanie notatek i pomysłów dotyczących wyglądu strony. 
+### 5. Test
+Prototyp należy pokazać fryzjerce, kilku osobom i zapytać, czy łatwo znajdują informacje o fryzjerce, zdjęcia fryzur, adres. Na podstawie uwag, opinii można poprawić układ i treść strony.
